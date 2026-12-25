@@ -123,6 +123,33 @@ professional_growth:
 
 ---
 
+---
+
+## Contribution Journey
+
+<div align="center">
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/monishagorle2-coder/monishagorle2-coder/output/github-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/monishagorle2-coder/monishagorle2-coder/output/github-snake.svg"
+  />
+  <img
+    alt="Animated GitHub contribution snake"
+    src="https://raw.githubusercontent.com/monishagorle2-coder/monishagorle2-coder/output/github-snake.svg"
+  />
+</picture>
+
+<sub>Automatically updated every day using GitHub Actions.</sub>
+
+</div>
+
+---
+
 ## Let's Connect
 
 <div align="center">
