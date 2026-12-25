@@ -113,18 +113,6 @@ professional_growth:
 
 ---
 
-## Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=monishagorle2-coder&bg_color=1a1b27&color=B794F4&line=B794F4&point=FFFFFF&area=true&hide_border=true" alt="Contribution Graph" />
-
-</div>
-
----
-
----
-
 ## Contribution Journey
 
 <div align="center">
